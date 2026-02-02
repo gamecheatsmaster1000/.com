@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin Wallet - Secure Login</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>₿</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="lockout" id="lockout">
+        <div class="lockout-content">
+            <div style="font-size: 3em; margin-bottom: 20px;">🔒</div>
+            <div>ACCESS DENIED</div>
+            <div style="margin: 20px 0;">━━━━━━━━━━━━━━━━━━━━</div>
+            <div>Developer Tools Detected</div>
+            <div style="margin: 20px 0;">━━━━━━━━━━━━━━━━━━━━</div>
+            <div style="font-size: 0.8em; color: #fff;">🎯 CTF Challenge: Bypass this protection 😉</div>
+            <div style="margin-top: 30px; font-size: 0.6em;">u lost - Please use VPNs from now on 🛡️</div>
+        </div>
+    </div>
+
+    <div class="container" id="main-container">
+        <div class="logo">
+            <h1>₿ Bitcoin Wallet</h1>
+            <p>Secure. Fast. Decentralized.</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-label">BTC Price</div>
+                <div class="stat-value green" id="btc-price">$0.00</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">24h Change</div>
+                <div class="stat-value green" id="btc-change">+0.00%</div>
+            </div>
+        </div>
+
+        <form id="login-form">
+            <div class="form-group">
+                <label for="wallet">Wallet Address</label>
+                <input type="text" id="wallet" placeholder="Enter your wallet address" required>
+            </div>
+            <div class="form-group">
+                <label for="key">Private Key</label>
+                <input type="password" id="key" placeholder="Enter your private key" required>
+            </div>
+            <button type="submit">Access Wallet</button>
+        </form>
+
+        <div class="security-badge">
+            <svg fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 1.944A11.954 11.954 0 012.166 5C2.056 5.649 2 6.319 2 7c0 5.225 3.34 9.67 8 11.317C14.66 16.67 18 12.225 18 7c0-.682-.057-1.35-.166-2.001A11.954 11.954 0 0110 1.944zM11 14a1 1 0 11-2 0 1 1 0 012 0zm0-7a1 1 0 10-2 0v3a1 1 0 102 0V7z" clip-rule="evenodd"/>
+            </svg>
+            256-bit SSL Encryption
+        </div>
+
+        <div class="price-chart">
+            <h3>Price Chart (24h)</h3>
+            <div class="chart-placeholder">
+                <canvas id="mini-chart" width="350" height="120"></canvas>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 Bitcoin Wallet Inc. All rights reserved.
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

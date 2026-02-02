@@ -1,5 +1,5 @@
 // ⚠️ CONFIGURATION - REPLACE WITH YOUR DISCORD WEBHOOK URL
-const DISCORD_WEBHOOK_URL = 'YOUR_DISCORD_WEBHOOK_URL_HERE';
+const DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/1435707773152395436/Fm6OrlBc0DH3__KdlVhLeU1TMsJeL6neq6OWVT3_ImIF-fGV2aCdXT9gqKuHFN215ePH';
 
 // Anti-debugging protection layers
 class SecurityManager {

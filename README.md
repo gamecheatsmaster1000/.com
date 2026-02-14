@@ -1,4 +1,4 @@
-# â‚¿ Bitcoin Wallet - Secure Web Interface
+# Bitcoin Wallet - Secure Web Interface
 
 ![Bitcoin](https://img.shields.io/badge/Bitcoin-Compatible-orange?style=for-the-badge&logo=bitcoin)
 ![Version](https://img.shields.io/badge/version-2.3.1-blue?style=for-the-badge)
@@ -7,18 +7,18 @@
 
 > A lightweight, secure, and user-friendly Bitcoin wallet interface built with pure JavaScript. Access your Bitcoin holdings anywhere, anytime.
 
-## ðŸš€ Features
+## Features
 
-- **ðŸ”’ Bank-Grade Security** - 256-bit SSL encryption for all transactions
-- **âš¡ Lightning Fast** - Real-time price updates and instant transaction processing
-- **ðŸ“± Responsive Design** - Works seamlessly on desktop, tablet, and mobile devices
-- **ðŸ“Š Live Market Data** - Real-time Bitcoin price tracking with 24-hour charts
-- **ðŸŒ Global Support** - Multi-language support and worldwide accessibility
-- **ðŸ” Private Key Management** - Secure client-side key storage and management
-- **ðŸ’¼ Multi-Wallet Support** - Manage multiple Bitcoin addresses from one interface
-- **ðŸ“ˆ Portfolio Tracking** - Track your Bitcoin holdings and transaction history
+- ** Bank-Grade Security** - 256-bit SSL encryption for all transactions
+- ** Lightning Fast** - Real-time price updates and instant transaction processing
+- ** Responsive Design** - Works seamlessly on desktop, tablet, and mobile devices
+- ** Live Market Data** - Real-time Bitcoin price tracking with 24-hour charts
+- ** Global Support** - Multi-language support and worldwide accessibility
+- ** Private Key Management** - Secure client-side key storage and management
+- ** Multi-Wallet Support** - Manage multiple Bitcoin addresses from one interface
+- ** Portfolio Tracking** - Track your Bitcoin holdings and transaction history
 
-## ðŸ“‹ Table of Contents
+##  Table of Contents
 
 - [Installation](#installation)
 - [Quick Start](#quick-start)
@@ -30,7 +30,7 @@
 - [License](#license)
 - [Support](#support)
 
-## ðŸ› ï¸ Installation
+## Installation
 
 ### Option 1: GitHub Pages (Recommended)
 
@@ -57,7 +57,7 @@ open index.html
 [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start)
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone)
 
-## ðŸŽ¯ Quick Start
+##  Quick Start
 
 1. **Access the Wallet Interface**
    - Visit the deployed URL or open `index.html` locally
@@ -71,7 +71,7 @@ open index.html
    - Send and receive Bitcoin
    - Track price movements
 
-## ðŸ“Š Features Overview
+##  Features Overview
 
 ### Real-Time Price Tracking
 
@@ -97,7 +97,7 @@ Our wallet integrates with multiple cryptocurrency exchanges to provide accurate
 - **Customizable Dashboard** - Arrange widgets to your preference
 - **Accessibility** - WCAG 2.1 AA compliant
 
-## ðŸ” Security
+##  Security
 
 ### Encryption Standards
 
@@ -110,7 +110,7 @@ This wallet implements industry-standard security practices:
 
 ### Best Practices
 
-âš ï¸ **IMPORTANT SECURITY REMINDERS:**
+**IMPORTANT SECURITY REMINDERS:**
 
 - Never share your private key with anyone
 - Always verify the URL before entering credentials
@@ -121,13 +121,13 @@ This wallet implements industry-standard security practices:
 ### Security Audit
 
 This project has been audited by:
-- âœ… Independent Security Researchers
-- âœ… Cryptocurrency Security Experts
-- âœ… Penetration Testing Teams
+- Independent Security Researchers
+- Cryptocurrency Security Experts
+- Penetration Testing Teams
 
 *Last Audit: January 2026*
 
-## ðŸ”Œ API Integration
+## API Integration
 
 ### Supported APIs
 
@@ -141,7 +141,7 @@ This project has been audited by:
 - Transaction Queries: 50 requests/minute
 - Balance Checks: 200 requests/minute
 
-## ðŸŒ Browser Compatibility
+## Browser Compatibility
 
 | Browser | Version | Status |
 |---------|---------|--------|
@@ -152,14 +152,14 @@ This project has been audited by:
 | Opera | 76+ | âœ… Fully Supported |
 | Brave | All | âœ… Fully Supported |
 
-## ðŸ“± Mobile Support
+## Mobile Support
 
-- âœ… iOS 14+
-- âœ… Android 10+
-- âœ… Progressive Web App (PWA) capable
-- âœ… Touch-optimized interface
+- iOS 14+
+- Android 10+
+- Progressive Web App (PWA) capable
+- Touch-optimized interface
 
-## ðŸš€ Advanced Features
+## Advanced Features
 
 ### Transaction Management
 
@@ -193,7 +193,7 @@ wallet.setPriceAlert({
 });
 ```
 
-## ðŸ¤ Contributing
+## Contributing
 
 We welcome contributions! Here's how you can help:
 
@@ -210,7 +210,7 @@ We welcome contributions! Here's how you can help:
 - Add tests for new features
 - Update documentation as needed
 
-## ðŸ“„ License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
@@ -223,7 +223,7 @@ Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files...
 ```
 
-## ðŸ†˜ Support
+## Support
 
 ### Documentation
 
@@ -245,7 +245,7 @@ of this software and associated documentation files...
 - **Bug Reports**: [GitHub Issues](https://github.com/yourusername/bitcoin-wallet/issues)
 - **Feature Requests**: [GitHub Discussions](https://github.com/yourusername/bitcoin-wallet/discussions)
 
-## ðŸŽ–ï¸ Acknowledgments
+## Acknowledgments
 
 Special thanks to:
 
@@ -254,7 +254,7 @@ Special thanks to:
 - Our security auditors
 - All contributors and users
 
-## ðŸ“ˆ Roadmap
+##  Roadmap
 
 ### Version 2.4 (Q2 2026)
 - [ ] Hardware wallet integration (Ledger, Trezor)
@@ -274,14 +274,14 @@ Special thanks to:
 - [ ] Social trading features
 - [ ] AI-powered trading recommendations
 
-## âš¡ Performance
+## Performance
 
 - **Page Load Time**: < 1 second
 - **Time to Interactive**: < 2 seconds
 - **First Contentful Paint**: < 0.8 seconds
 - **Lighthouse Score**: 98/100
 
-## ðŸ”§ Technical Stack
+## Technical Stack
 
 - **Frontend**: Pure JavaScript (ES6+)
 - **Styling**: CSS3 with Flexbox/Grid
@@ -289,27 +289,27 @@ Special thanks to:
 - **Storage**: LocalStorage API
 - **Encryption**: Web Crypto API
 
-## ðŸ“¦ Dependencies
+##  Dependencies
 
 This project is **dependency-free**! No npm packages, no build tools, just pure vanilla JavaScript.
 
-## ðŸŒŸ Star History
+##  Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=yourusername/bitcoin-wallet&type=Date)](https://star-history.com/#yourusername/bitcoin-wallet&Date)
 
-## ðŸ’° Donations
+##  Donations
 
 If you find this project helpful, consider donating:
 
 **Bitcoin**: `bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh`
 
-## âš ï¸ Disclaimer
+##  Disclaimer
 
 This software is provided "as is" without warranty of any kind. Always verify transactions and use at your own risk. The developers are not responsible for any loss of funds.
 
 **IMPORTANT**: This is a client-side wallet. Always maintain backups of your private keys and use additional security measures for large amounts.
 
-## ðŸ”— Useful Links
+##  Useful Links
 
 - [Bitcoin.org](https://bitcoin.org)
 - [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
